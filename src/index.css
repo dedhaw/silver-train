@@ -1,14 +1,123 @@
-@import '@fontsource/montserrat/index.css';
-@import '@fontsource/montserrat/700.css';
+@import "@fontsource/space-grotesk/500.css";
+@import "@fontsource/space-grotesk/600.css";
+@import "@fontsource/space-grotesk/700.css";
+@import "@fontsource/plus-jakarta-sans/400.css";
+@import "@fontsource/plus-jakarta-sans/500.css";
+@import "@fontsource/plus-jakarta-sans/600.css";
+@import "@fontsource/plus-jakarta-sans/700.css";
+@import "@fontsource/jetbrains-mono/400.css";
+@import "@fontsource/jetbrains-mono/500.css";
+
+:root {
+  --obsidian: #080b10;
+  --basalt: #10151e;
+  --basalt-hover: #161d29;
+  --snow: #f4f7fa;
+  --ice: #e7eef5;
+  --white: #ffffff;
+
+  --text-light: #f4f7fa;
+  --text-light-muted: #9aa7b8;
+  --text-dark: #0e141d;
+  --text-dark-muted: #506073;
+
+  --line-dark: rgba(244, 247, 250, 0.12);
+  --line-dark-strong: rgba(244, 247, 250, 0.24);
+  --line-light: rgba(14, 20, 29, 0.11);
+
+  --glacier: #58b4ff;
+  --glacier-deep: #2486d8;
+  --alpenglow: #e8836b;
+
+  --font-display: "Space Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --max-width: 1280px;
+  --gutter: clamp(1.25rem, 4vw, 3.25rem);
+  --nav-height: 76px;
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-pill: 999px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--obsidian);
+  color: var(--text-light);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
 
 body {
-    font-family: "Montserrat", sans-serif;
-    margin: 0;
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--obsidian);
+  color: var(--text-light);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.65;
+  overflow-x: hidden;
 }
 
-h1 {
-    text-align: center;
-    color: #333;
-    font-weight: 300;
+img {
+  display: block;
+  max-width: 100%;
 }
 
+a {
+  color: inherit;
+}
+
+button,
+input,
+textarea {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--glacier);
+  outline-offset: 3px;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+}
+
+p {
+  margin: 0;
+}
+
+::selection {
+  background: rgba(88, 180, 255, 0.28);
+  color: #ffffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
