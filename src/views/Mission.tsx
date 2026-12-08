@@ -26,9 +26,9 @@ const Scrim = styled.div`
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(8, 11, 16, 0.56) 0%,
-    rgba(8, 11, 16, 0.28) 40%,
-    rgba(8, 11, 16, 0.96) 100%
+    rgba(18, 20, 22, 0.54) 0%,
+    rgba(18, 20, 22, 0.26) 40%,
+    rgba(18, 20, 22, 0.96) 100%
   );
 `;
 
@@ -147,12 +147,12 @@ const SplitBar = styled.div`
 
 const BarSliceA = styled.div`
   width: 10%;
-  background: var(--glacier);
+  background: var(--amber);
 `;
 
 const BarSliceB = styled.div`
   width: 10%;
-  background: var(--alpenglow);
+  background: var(--sage);
 `;
 
 const PartnerGrid = styled.div`
@@ -173,13 +173,13 @@ const PartnerBlock = styled.article`
   gap: 0.85rem;
 `;
 
-const ShareStat = styled.div<{ $accent: "glacier" | "alpenglow" }>`
+const ShareStat = styled.div<{ $accent: "amber" | "sage" }>`
   font-family: var(--font-mono);
   font-size: clamp(2.25rem, 4.5vw, 3.25rem);
   font-weight: 500;
   line-height: 1;
   color: ${({ $accent }) =>
-    $accent === "glacier" ? "var(--glacier)" : "var(--alpenglow)"};
+    $accent === "amber" ? "var(--amber)" : "var(--sage)"};
 `;
 
 const PartnerTitle = styled.h3`
@@ -205,8 +205,8 @@ const PartnerLink = styled.a`
   transition: color 0.2s ease, text-decoration-color 0.2s ease;
 
   &:hover {
-    color: var(--glacier);
-    text-decoration-color: var(--glacier);
+    color: var(--amber);
+    text-decoration-color: var(--amber);
   }
 `;
 
@@ -280,7 +280,7 @@ export default function Mission() {
 
             <PartnerGrid>
               <PartnerBlock>
-                <ShareStat $accent="glacier">10%</ShareStat>
+                <ShareStat $accent="amber">10%</ShareStat>
                 <PartnerTitle>The Service Board</PartnerTitle>
                 <PartnerText>
                   A Seattle nonprofit mentoring local youth through
@@ -298,7 +298,7 @@ export default function Mission() {
               </PartnerBlock>
 
               <PartnerBlock>
-                <ShareStat $accent="alpenglow">10%</ShareStat>
+                <ShareStat $accent="sage">10%</ShareStat>
                 <PartnerTitle>Share Winter Foundation</PartnerTitle>
                 <PartnerText>
                   Working across the country to fund learn-to-ski and snowboard

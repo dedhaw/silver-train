@@ -27,9 +27,9 @@ const Scrim = styled.div`
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(8, 11, 16, 0.56) 0%,
-    rgba(8, 11, 16, 0.28) 42%,
-    rgba(8, 11, 16, 0.96) 100%
+    rgba(18, 20, 22, 0.54) 0%,
+    rgba(18, 20, 22, 0.28) 42%,
+    rgba(18, 20, 22, 0.96) 100%
   );
 `;
 

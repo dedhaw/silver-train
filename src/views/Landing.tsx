@@ -36,10 +36,10 @@ const HeroScrim = styled.div`
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(8, 11, 16, 0.52) 0%,
-    rgba(8, 11, 16, 0.18) 38%,
-    rgba(8, 11, 16, 0.84) 78%,
-    rgba(8, 11, 16, 0.98) 100%
+    rgba(18, 20, 22, 0.5) 0%,
+    rgba(18, 20, 22, 0.18) 38%,
+    rgba(18, 20, 22, 0.84) 78%,
+    rgba(18, 20, 22, 0.98) 100%
   );
 `;
 
@@ -99,7 +99,8 @@ const PrimaryButton = styled(Link)`
   transition: background-color 0.2s ease, transform 0.15s ease;
 
   &:hover {
-    background: var(--glacier);
+    background: var(--amber);
+    color: #ffffff;
   }
 
   &:active {
@@ -113,7 +114,7 @@ const SecondaryButton = styled(Link)`
   justify-content: center;
   height: 50px;
   padding: 0 1.75rem;
-  background: rgba(16, 21, 30, 0.56);
+  background: rgba(28, 41, 34, 0.56);
   backdrop-filter: blur(10px);
   color: #ffffff;
   border: 1px solid var(--line-dark-strong);
@@ -137,7 +138,7 @@ const TelemetryStrip = styled.div`
   position: relative;
   z-index: 2;
   border-top: 1px solid var(--line-dark);
-  background: rgba(8, 11, 16, 0.65);
+  background: rgba(18, 20, 22, 0.72);
   backdrop-filter: blur(12px);
 `;
 
@@ -208,7 +209,7 @@ const LookFrame = styled.div<{ $tall?: boolean }>`
   border-radius: var(--radius-md);
   border: 1px solid var(--line-dark);
   aspect-ratio: ${({ $tall }) => ($tall ? "4 / 5" : "16 / 11")};
-  background: var(--basalt);
+  background: var(--pine);
 
   img {
     width: 100%;
@@ -303,7 +304,7 @@ const PartnerShare = styled.span`
   font-family: var(--font-mono);
   font-size: 1.125rem;
   font-weight: 500;
-  color: var(--glacier-deep);
+  color: var(--amber);
   display: block;
   margin-bottom: 0.3rem;
 `;
@@ -343,7 +344,7 @@ const DarkButton = styled(Link)`
   transition: background-color 0.2s ease, transform 0.15s ease;
 
   &:hover {
-    background: var(--glacier-deep);
+    background: var(--amber);
   }
 
   &:active {

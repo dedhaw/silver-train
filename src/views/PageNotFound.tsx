@@ -23,7 +23,7 @@ const Code = styled.p`
   font-size: clamp(3.5rem, 8vw, 5.5rem);
   font-weight: 500;
   line-height: 1;
-  color: var(--glacier);
+  color: var(--amber);
   margin-bottom: 1rem;
 `;
 
@@ -55,7 +55,8 @@ const HomeButton = styled(Link)`
   transition: background-color 0.2s ease;
 
   &:hover {
-    background: var(--glacier);
+    background: var(--amber);
+    color: #ffffff;
   }
 `;
 

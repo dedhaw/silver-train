@@ -8,7 +8,7 @@ interface DropWaitlistProps {
 }
 
 const Section = styled.section<{ $light: boolean }>`
-  background: ${({ $light }) => ($light ? "var(--snow)" : "var(--basalt)")};
+  background: ${({ $light }) => ($light ? "var(--snow)" : "var(--pine)")};
   color: ${({ $light }) => ($light ? "var(--text-dark)" : "var(--text-light)")};
   border-top: 1px solid
     ${({ $light }) => ($light ? "var(--line-light)" : "var(--line-dark)")};
@@ -66,7 +66,7 @@ const Input = styled.input<{ $light: boolean }>`
     ${({ $light }) =>
       $light ? "rgba(14, 20, 29, 0.22)" : "var(--line-dark-strong)"};
   background: ${({ $light }) =>
-    $light ? "var(--white)" : "rgba(8, 11, 16, 0.72)"};
+    $light ? "var(--white)" : "rgba(18, 20, 22, 0.62)"};
   color: ${({ $light }) => ($light ? "var(--text-dark)" : "#ffffff")};
 
   &::placeholder {
@@ -89,8 +89,8 @@ const Button = styled.button<{ $light: boolean }>`
   transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
 
   &:hover {
-    background: var(--glacier);
-    color: var(--obsidian);
+    background: var(--amber);
+    color: #ffffff;
   }
 
   &:active {
@@ -102,7 +102,7 @@ const StatusMessage = styled.p<{ $error?: boolean; $light: boolean }>`
   font-size: 0.875rem;
   padding-left: 0.5rem;
   color: ${({ $error, $light }) =>
-    $error ? "#ef4444" : $light ? "var(--glacier-deep)" : "var(--glacier)"};
+    $error ? "#ef4444" : $light ? "var(--amber-deep)" : "var(--sage)"};
 `;
 
 const HelperText = styled.p<{ $light: boolean }>`

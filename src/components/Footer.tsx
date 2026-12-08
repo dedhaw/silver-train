@@ -79,7 +79,7 @@ const FooterLink = styled(Link)`
   transition: color 0.2s ease;
 
   &:hover {
-    color: var(--glacier);
+    color: var(--amber);
   }
 `;
 
@@ -91,7 +91,7 @@ const ExternalLink = styled.a`
   transition: color 0.2s ease;
 
   &:hover {
-    color: var(--glacier);
+    color: var(--amber);
   }
 `;
 

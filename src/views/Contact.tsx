@@ -68,12 +68,12 @@ const ChannelLink = styled.a`
   transition: color 0.2s ease;
 
   &:hover {
-    color: var(--glacier);
+    color: var(--amber);
   }
 `;
 
 const FormPanel = styled.form`
-  background: var(--basalt);
+  background: var(--pine);
   border: 1px solid var(--line-dark);
   border-radius: var(--radius-md);
   padding: clamp(1.75rem, 4vw, 2.75rem);
@@ -104,7 +104,7 @@ const Input = styled.input`
   padding: 0 1rem;
   font-size: 0.9375rem;
   color: #ffffff;
-  background: rgba(8, 11, 16, 0.72);
+  background: rgba(18, 20, 22, 0.65);
   border: 1px solid var(--line-dark-strong);
   border-radius: var(--radius-sm);
 
@@ -118,7 +118,7 @@ const Textarea = styled.textarea`
   padding: 0.85rem 1rem;
   font-size: 0.9375rem;
   color: #ffffff;
-  background: rgba(8, 11, 16, 0.72);
+  background: rgba(18, 20, 22, 0.65);
   border: 1px solid var(--line-dark-strong);
   border-radius: var(--radius-sm);
   resize: vertical;
@@ -142,7 +142,8 @@ const SubmitButton = styled.button`
   transition: background-color 0.2s ease, transform 0.15s ease;
 
   &:hover {
-    background: var(--glacier);
+    background: var(--amber);
+    color: #ffffff;
   }
 
   &:active {
@@ -152,7 +153,7 @@ const SubmitButton = styled.button`
 
 const Feedback = styled.p<{ $error?: boolean }>`
   font-size: 0.9375rem;
-  color: ${({ $error }) => ($error ? "#ef4444" : "var(--glacier)")};
+  color: ${({ $error }) => ($error ? "#ef4444" : "var(--sage)")};
 `;
 
 export default function Contact() {

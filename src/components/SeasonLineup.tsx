@@ -92,7 +92,7 @@ const Heading = styled.h2`
 
 const Subcopy = styled.p`
   font-size: 1rem;
-  color: var(--text-light-muted);
+  color: var(--sage);
   max-width: 46ch;
 `;
 
@@ -120,15 +120,15 @@ const TabButton = styled.button<{ $active: boolean }>`
   border: none;
   border-bottom: 1px solid var(--line-dark);
   border-left: 2px solid
-    ${({ $active }) => ($active ? "var(--glacier)" : "transparent")};
+    ${({ $active }) => ($active ? "var(--amber)" : "transparent")};
   background: ${({ $active }) =>
-    $active ? "var(--basalt)" : "transparent"};
+    $active ? "var(--pine)" : "transparent"};
   color: #ffffff;
   cursor: pointer;
   transition: background-color 0.2s ease, border-color 0.2s ease;
 
   &:hover {
-    background: var(--basalt);
+    background: var(--pine);
   }
 `;
 
@@ -151,17 +151,17 @@ const TabCode = styled.span<{ $active: boolean }>`
   font-family: var(--font-mono);
   font-size: 0.75rem;
   color: ${({ $active }) =>
-    $active ? "var(--glacier)" : "var(--text-light-muted)"};
+    $active ? "var(--amber)" : "var(--sage)"};
 `;
 
 const TabCategory = styled.span`
   display: block;
   font-size: 0.875rem;
-  color: var(--text-light-muted);
+  color: var(--sage);
 `;
 
 const DetailPanel = styled.div`
-  background: var(--basalt);
+  background: var(--pine);
   border: 1px solid var(--line-dark);
   border-radius: var(--radius-md);
   overflow: hidden;
@@ -222,7 +222,7 @@ const SpecItem = styled.div`
 const SpecLabel = styled.dt`
   font-family: var(--font-mono);
   font-size: 0.72rem;
-  color: var(--text-light-muted);
+  color: var(--sage);
   text-transform: uppercase;
   letter-spacing: 0.06em;
 `;

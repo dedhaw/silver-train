@@ -32,9 +32,9 @@ const Bar = styled.div<{ $scrolled: boolean; $solid: boolean }>`
   border-radius: ${({ $scrolled }) => ($scrolled ? "var(--radius-pill)" : "0")};
   background: ${({ $scrolled, $solid }) =>
     $scrolled
-      ? "rgba(12, 17, 25, 0.78)"
+      ? "rgba(18, 20, 22, 0.84)"
       : $solid
-        ? "rgba(8, 11, 16, 0.92)"
+        ? "rgba(18, 20, 22, 0.94)"
         : "transparent"};
   backdrop-filter: ${({ $scrolled, $solid }) =>
     $scrolled || $solid ? "blur(18px) saturate(140%)" : "none"};
@@ -111,7 +111,7 @@ const NavItem = styled(Link)<{ $active: boolean }>`
     right: 0;
     bottom: -6px;
     height: 1.5px;
-    background: var(--glacier);
+    background: var(--amber);
     transform: scaleX(${({ $active }) => ($active ? 1 : 0)});
     transform-origin: left center;
     transition: transform 0.25s var(--ease-out);
@@ -141,8 +141,8 @@ const NavCta = styled(Link)`
   transition: background-color 0.2s ease, transform 0.15s ease;
 
   &:hover {
-    background: var(--glacier);
-    color: var(--obsidian);
+    background: var(--amber);
+    color: #ffffff;
   }
 
   &:active {
@@ -236,7 +236,7 @@ const DrawerLink = styled(Link)<{ $active: boolean }>`
   font-size: 1.75rem;
   font-weight: 600;
   padding: 0.65rem 0;
-  color: ${({ $active }) => ($active ? "var(--glacier)" : "rgba(244, 247, 250, 0.78)")};
+  color: ${({ $active }) => ($active ? "var(--amber)" : "rgba(244, 245, 247, 0.78)")};
   border-bottom: 1px solid var(--line-dark);
 
   &:hover {

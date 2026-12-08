@@ -9,25 +9,26 @@
 @import "@fontsource/jetbrains-mono/500.css";
 
 :root {
-  --obsidian: #080b10;
-  --basalt: #10151e;
-  --basalt-hover: #161d29;
-  --snow: #f4f7fa;
-  --ice: #e7eef5;
+  --obsidian: #121416;
+  --pine: #1c2922;
+  --pine-elevated: #23332a;
+  --snow: #f4f5f7;
   --white: #ffffff;
+  --sage: #c2cdcd;
+  --shale: #8a8279;
 
-  --text-light: #f4f7fa;
-  --text-light-muted: #9aa7b8;
-  --text-dark: #0e141d;
-  --text-dark-muted: #506073;
+  --text-light: #f4f5f7;
+  --text-light-muted: #b2bdbc;
+  --text-dark: #121416;
+  --text-dark-muted: #4a5258;
 
-  --line-dark: rgba(244, 247, 250, 0.12);
-  --line-dark-strong: rgba(244, 247, 250, 0.24);
-  --line-light: rgba(14, 20, 29, 0.11);
+  --line-dark: rgba(194, 205, 205, 0.14);
+  --line-dark-strong: rgba(194, 205, 205, 0.28);
+  --line-light: rgba(18, 20, 22, 0.12);
 
-  --glacier: #58b4ff;
-  --glacier-deep: #2486d8;
-  --alpenglow: #e8836b;
+  --amber: #c86432;
+  --amber-hover: #de7744;
+  --amber-deep: #a94f23;
 
   --font-display: "Space Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
   --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
@@ -84,7 +85,7 @@ textarea {
 }
 
 :focus-visible {
-  outline: 2px solid var(--glacier);
+  outline: 2px solid var(--amber);
   outline-offset: 3px;
 }
 
@@ -104,7 +105,7 @@ p {
 }
 
 ::selection {
-  background: rgba(88, 180, 255, 0.28);
+  background: rgba(200, 100, 50, 0.35);
   color: #ffffff;
 }
 
