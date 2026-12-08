@@ -1,0 +1,11 @@
+{
+  "config_version": "2",
+  "repo_id": "repo_01a25415-8a1f-77c8-83a6-1229fa6f77cd",
+  "repo_remote_hashes": [
+    "sha256:6a90e5df2f48a485cfaa4545edeedf5ac61b665052b7b1d745457a274f03ca9d"
+  ],
+  "team_id": "team_epw661w23k",
+  "team_name": "Dev's Private Team",
+  "endpoint": "https://sageox.ai",
+  "update_frequency_hours": 24
+}
